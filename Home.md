@@ -24,5 +24,5 @@ After executing this command, a new "dist" directory will be created, where linu
 
 More details can be found on the following pages:
 
-https://goreleaser.com/install/
-https://nfpm.goreleaser.com/install/
+`https://goreleaser.com/install/`
+`https://nfpm.goreleaser.com/install/`
