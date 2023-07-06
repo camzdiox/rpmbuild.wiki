@@ -21,6 +21,8 @@ In order to generate a linux package, the following steps are required:
 `goreleaser release --skip-publish -f goreleaser.yml --snapshot --clean`
 
 After executing this command, a new "dist" directory will be created, where linux packages can be found.
+
 More details can be found on the following pages:
+
 https://goreleaser.com/install/
 https://nfpm.goreleaser.com/install/
